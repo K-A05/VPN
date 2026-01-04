@@ -1,0 +1,16 @@
+#Go binaries
+vpn-client
+*.exe
+*.out
+
+# Build artifacts
+*.test
+*.prof
+
+# Editor Files
+*.swp
+*.swc
+
+# OS junk
+.DS_Store
+
