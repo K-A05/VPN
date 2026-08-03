@@ -62,7 +62,7 @@ vpn-client/
   not build/run on macOS or Windows without platform-specific alternatives.
 - **Root privileges** — creating a TUN interface requires elevated
   permissions (`sudo`).
-- Go 1.20+ (or whatever version you built/tested against)
+- Go 1.20+ (or whatever version you want to build/test it against)
 
 ## Usage
 
